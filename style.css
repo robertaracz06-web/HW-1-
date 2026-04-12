@@ -71,7 +71,7 @@ body {
 }
 
 /* =========================================
-   PAGINA: ACASĂ (acasa.html)
+   ACASĂ (acasa.html)
    ========================================= */
 .hero-section {
     background-color: white;
@@ -145,7 +145,7 @@ body {
 }
 
 /* =========================================
-   PAGINA: Abilitati (abilitati.html) 
+   Abilitati (abilitati.html) 
    ========================================= */
 .page-content {
     max-width: 1000px;
@@ -226,7 +226,7 @@ tr:hover {
 }
 
 /* =========================================
-    PAGINA: CONTACT (contact.html)
+    CONTACT (contact.html)
    ========================================= */
 .form-container {
     background-color: white;
@@ -297,7 +297,7 @@ input[type="submit"]:hover {
 }
 
 /* =========================================
-     CV (cv.html)
+    CV (cv.html)
    ========================================= */
 .cv-container {
     display: grid;
@@ -440,7 +440,7 @@ input[type="submit"]:hover {
 }
 
 /* =========================================
-    PAGINA: CARD PERSONAL (card.html)
+    CARD PERSONAL (card.html)
    ========================================= */
 #personal-card {
     background-color: #ffffff;
@@ -454,7 +454,7 @@ input[type="submit"]:hover {
     border-top: 10px solid #3f6d4d; 
 }
 
-/* Folosim ID-ul pentru a restrânge stilurile DOAR la acest card */
+
 #personal-card .nume {
     color: #333;
     font-size: 1.6rem;
