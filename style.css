@@ -297,7 +297,7 @@ input[type="submit"]:hover {
 }
 
 /* =========================================
-    PAGINA: CV (cv.html)
+     CV (cv.html)
    ========================================= */
 .cv-container {
     display: grid;
@@ -306,6 +306,7 @@ input[type="submit"]:hover {
     max-width: 1000px;
     margin: 0 auto; 
     margin-top: 90px;
+    margin-bottom: 20px;
     padding: 0 20px;
 }
 
@@ -339,6 +340,7 @@ input[type="submit"]:hover {
     gap: 15px;
     flex-wrap: wrap; 
     list-style: none;
+    margin-top: 8px;
 }
 
 .skills-list li {
@@ -364,7 +366,7 @@ input[type="submit"]:hover {
     box-shadow: 0 4px 8px rgba(0,0,0,0.1);
     display: flex;
     flex-direction: column;
-    justify-content: space-between; 
+    justify-content: flex-start; 
     gap: 10px;
 }
 
@@ -377,6 +379,64 @@ input[type="submit"]:hover {
 
 .card-special h3 {
     color: white;
+}
+
+.cv-photo {
+    width: 150px;       
+    height: 150px;      
+    border-radius: 50%; 
+    object-fit: cover;  
+    border: 5px solid #ffffff; 
+    display: block;
+    margin: 0 auto 15px auto; 
+}
+
+.languages-details ul,
+.hobbies-list {
+    list-style: none; 
+    padding-left: 0;  
+}
+
+.languages-details li,
+.hobbies-list li {
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 8px 12px;
+    border-radius: 5px; 
+    margin-top: 10px;
+    margin-bottom: 8px; 
+}
+
+.hobbies-list li {
+    background-color: #f0f4f1;
+    border-left: 4px solid #438d4c;
+    color: #333;
+}
+
+.education-item {
+    background-color: white; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+    margin-top: 10px;
+    margin-bottom: 20px; 
+    border-left: 5px solid #438d4c; 
+}
+
+.education-item h3 {
+    color: #194914; 
+    margin-bottom: 5px;
+}
+
+.education-item .institution {
+    font-weight: bold; 
+    color: #333;
+}
+
+.education-item .duration {
+    color: #666; 
+    font-size: 0.9rem; 
+    font-style: italic; 
+    margin-bottom: 10px;
 }
 
 /* =========================================
